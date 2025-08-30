@@ -1,0 +1,10 @@
+apis:
+  main:
+    root: openapi.yaml
+extends:
+  - recommended
+rules:
+  no-empty-servers: off
+theme:
+  openapi:
+    htmlTemplate: minimal

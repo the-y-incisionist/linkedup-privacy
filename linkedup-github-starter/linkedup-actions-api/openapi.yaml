@@ -1,0 +1,33 @@
+openapi: 3.1.0
+info:
+  title: LinkedUp Actions API
+  version: 0.1.0
+  description: >
+    Minimal OpenAPI for LinkedUp GPT Actions. Replace placeholder server with your API gateway.
+servers:
+  - url: https://api.yourdomain.com
+    description: Production (replace with your actual domain)
+paths:
+  /healthz:
+    get:
+      summary: Health check
+      operationId: healthCheck
+      responses:
+        '200':
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+security:
+  - bearerAuth: []

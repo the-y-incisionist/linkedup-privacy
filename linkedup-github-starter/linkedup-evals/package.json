@@ -1,0 +1,9 @@
+{
+  "name": "linkedup-evals",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "evals": "node scripts/evals.js"
+  }
+}

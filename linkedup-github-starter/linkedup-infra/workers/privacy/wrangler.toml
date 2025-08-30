@@ -1,0 +1,8 @@
+# Example Wrangler config for a simple Worker (privacy route)
+name = "linkedup-privacy"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+[triggers]
+# Attach routes in Cloudflare dashboard or here once domain is set.
+# routes = ["yourdomain.com/privacy*"]
